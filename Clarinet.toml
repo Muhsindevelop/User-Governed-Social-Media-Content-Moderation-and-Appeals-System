@@ -5,9 +5,35 @@ authors = []
 telemetry = false
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+# Trait definitions
+[contracts.sip-009-nft-trait]
+path = "contracts/traits/sip-009-nft-trait.clar"
+epoch = "latest"
+
+[contracts.sip-010-ft-trait]
+path = "contracts/traits/sip-010-ft-trait.clar"
+epoch = "latest"
+
+# Core contracts
+[contracts.governance]
+path = "contracts/governance.clar"
+epoch = "latest"
+
+[contracts.content-registry]
+path = "contracts/content-registry.clar"
+epoch = "latest"
+
+[contracts.staking-rewards]
+path = "contracts/staking-rewards.clar"
+epoch = "latest"
+
+[contracts.moderation]
+path = "contracts/moderation.clar"
+epoch = "latest"
+
+[contracts.appeals]
+path = "contracts/appeals.clar"
+epoch = "latest"
 
 [repl.analysis]
 passes = ["check_checker"]
